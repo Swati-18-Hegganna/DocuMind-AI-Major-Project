@@ -66,3 +66,13 @@ https://github.com/Swati-18-Hegganna/DocuMind-AI-Major-Project
 ## Author
 
 Developed as a major project.
+
+## Live Demo 
+**Frontend:**
+https://documind-ai-seven-iota.vercel.app/
+
+**Backend:**
+https://documind-ai-major-project.onrender.com/
+
+**Backend Health Check:**
+https://documind-ai-major-project.onrender.com/health
