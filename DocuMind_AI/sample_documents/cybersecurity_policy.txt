@@ -1,0 +1,19 @@
+CYBERSECURITY POLICY – SAMPLE ORGANIZATION
+
+Purpose
+The organization protects information assets, customer data, systems and services through a risk-based security program. This policy establishes baseline responsibilities for employees, administrators and service providers.
+
+Identity and access management
+Every employee must use an individual account. Multi-factor authentication should be enabled for remote access and privileged accounts. Access must follow the principle of least privilege. Managers should review access rights periodically and remove access when a person changes role or leaves the organization.
+
+Data protection
+Confidential information must be classified and handled according to its sensitivity. Encryption should protect sensitive information during transmission and while stored. Approved backups should be maintained and recovery procedures tested regularly.
+
+Incident management
+Employees should report suspected security incidents to the security team promptly. The response process includes triage, containment, investigation, recovery and lessons learned. Evidence and incident decisions should be documented.
+
+Third-party risk
+Vendors with access to organizational data should be assessed before onboarding. Contracts should define security responsibilities, notification expectations and data handling requirements.
+
+Awareness and governance
+Security awareness training should be conducted regularly. Policy exceptions require documented approval and a review date. Security controls should be reviewed as technology and business risks change.

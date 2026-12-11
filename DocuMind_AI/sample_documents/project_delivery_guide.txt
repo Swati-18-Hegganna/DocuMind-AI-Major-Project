@@ -1,0 +1,19 @@
+PROJECT DELIVERY GUIDE – SAMPLE ORGANIZATION
+
+Overview
+Successful project delivery depends on clear scope, measurable outcomes, communication and active risk management. Each project should have an owner, delivery milestones and an agreed definition of success.
+
+Planning
+The project team documents objectives, stakeholders, assumptions, dependencies and constraints. Requirements should be prioritized and reviewed with stakeholders. A delivery roadmap should identify milestones, owners and acceptance criteria.
+
+Risk management
+The team maintains a risk register containing each risk, its likelihood, impact, owner and mitigation plan. Risks should be reviewed during project meetings. High-impact risks require an escalation path and a contingency plan.
+
+Quality assurance
+Testing should be planned throughout delivery. Defects should be recorded with severity, reproduction notes, owner and resolution status. Releases require review against acceptance criteria and a rollback plan.
+
+Communication
+The project manager shares progress, decisions, blockers and changes with stakeholders. Important decisions should be documented. Scope changes should be assessed for their effect on timeline, cost and quality.
+
+Retrospective
+At project completion, the team reviews outcomes, unresolved issues and lessons learned. Improvement actions should have owners and target dates.
