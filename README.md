@@ -1,139 +1,68 @@
-# DocuMind AI – Intelligent Document Analysis System
+# DocuMind AI – Major Project
 
-## 1. Project Overview
+## AI-Powered Document Analysis System
 
-DocuMind AI is an AI-powered web application designed to help users upload, understand, and analyze PDF and DOCX documents.
+DocuMind AI is an intelligent document analysis application that helps users upload documents, extract text, generate summaries, and interact with document content using AI.
 
-It uses Google's Gemini AI to answer questions about uploaded documents and generate easy-to-understand summaries. The application also stores uploaded documents in an SQLite database for future access.
-
-## 2. Key Features
+## Features
 
 - Upload PDF and DOCX documents.
-- Automatically extract text from uploaded documents.
-- Ask questions about documents using AI.
+- Extract text from uploaded documents.
 - Generate AI-powered document summaries.
-- Store documents using an SQLite database.
-- View and reopen previously uploaded documents.
-- Delete saved documents.
-- Interactive dashboard for document management.
+- Ask questions about uploaded documents.
+- Interactive web-based dashboard.
+- AI integration for document understanding.
 
-## 3. Technologies Used
+## Technology Stack
 
-### Frontend
+**Frontend:**
 - React.js
 - Vite
-- HTML
 - CSS
-- JavaScript
 
-### Backend
+**Backend:**
 - Python
 - FastAPI
-- SQLAlchemy
+
+**Database:**
 - SQLite
 
-### AI Integration
+**AI Integration:**
 - Google Gemini API
 
-### Document Processing
-- PyPDF
-- Python-docx
+## Project Structure
 
-## 4. System Architecture
+- `frontend/` – React frontend application.
+- `backend/` – FastAPI backend application.
 
-1. The user uploads a PDF or DOCX document through the React frontend.
-2. FastAPI receives the uploaded document.
-3. The backend extracts text from the document.
-4. Extracted text is stored in the SQLite database.
-5. Gemini AI processes questions and summary requests.
-6. The frontend displays the generated results.
+## How to Run Locally
 
-## 5. Project Structure
-
-```text
-DocuMind_AI_Major_Project/
-│
-├── frontend/
-│   └── src/
-│       ├── App.jsx
-│       ├── App.css
-│       ├── index.css
-│       └── main.jsx
-│
-├── backend/
-│   ├── app.py
-│   ├── database.py
-│   ├── requirements.txt
-│   └── .env
-│
-├── .gitignore
-└── README.md
-```
-
-## 6. Installation and Setup
-
-### Backend Setup
-
-Open PowerShell inside the backend folder.
-
-```powershell
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-```
-
-Create a `.env` file inside the backend folder and add:
-
-```env
-GEMINI_API_KEY=your_api_key_here
-```
-
-Start the backend:
-
-```powershell
-python -m uvicorn app:app --reload
-```
-
-### Frontend Setup
-
-Open another terminal inside the frontend folder.
-
-```powershell
+### Frontend
+```bash
+cd frontend
 npm install
 npm run dev
 ```
 
-Open the frontend URL displayed in the terminal.
+### Backend
+```bash
+cd backend
+pip install -r requirements.txt
+uvicorn app.main:app --reload
+```
 
-## 7. How the Application Works
+*Note: Check the backend entry-point filename and requirements before running these commands.*
 
-1. Upload a document.
-2. The application extracts its text.
-3. The extracted content is saved in SQLite.
-4. Ask questions about the document.
-5. Gemini AI generates relevant answers.
-6. Generate a summary of the document.
-7. Access or delete saved documents through the dashboard.
+## Live Demo
 
-## 8. Security
+Frontend: Add your Vercel deployment URL here.
 
-- Keep the Gemini API key private.
-- Never upload the `.env` file to GitHub.
-- Exclude virtual environment folders from GitHub.
-- Use environment variables for API keys.
+Backend API: Add your backend deployment URL here after hosting the backend.
 
-## 9. Future Enhancements
+## GitHub Repository
 
-- User authentication.
-- Support for additional document formats.
-- Document search functionality.
-- Export AI-generated summaries.
-- Improved document analytics.
-
-## 10. Project Outcome
-
-DocuMind AI demonstrates the practical integration of Artificial Intelligence, Natural Language Processing, full-stack web development, REST APIs, and database management in an intelligent document analysis system.
+https://github.com/Swati-18-Hegganna/DocuMind-AI-Major-Project
 
 ## Author
 
-Developed as an AI and Full-Stack Development project.
+Developed as a major project.
